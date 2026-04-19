@@ -1,0 +1,148 @@
+body {
+    font-family: 'Geometria', sans-serif;
+    background-color: #242424;
+    text-align: center;
+    border-radius: 9px;
+    color: #E0E0E0;
+}
+
+p {
+    text-align: center;
+    background-color: #313131;
+    font-size: 27px;
+    color: #E0E0E0; /* Яркий текст для читаемости */
+    padding: 10px;
+}
+
+.btn-submit {
+    text-align: center;
+    border-color: aquamarine;
+    border-radius: 9px;
+    background-color: rgb(77, 226, 176);
+    font-size: 27px;
+    margin-top: 50px;
+    cursor: pointer; /* Чтобы явно показать, что кнопка кликабельная */
+    color: #fff; /* Белый текст */
+    transition: all 0.2s ease;
+}
+
+#result {
+    color: rgb(255, 255, 255) !important;
+    font-weight: bold;
+    margin-top: 25px; /* или любое удобное значение */
+}
+
+#result.success {
+    color: green;
+}
+
+img {
+    width: 65%;
+    max-width: 450px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+    border: 1px solid #3a3b40;
+}
+
+/* Кнопки */
+button {
+    font-size: 30px;
+    padding: 15px 40px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    color: #fff;
+    background: linear-gradient(145deg, #4de2b0, #35a57c);
+    box-shadow: 0 6px #2c7a5b, 0 10px 20px rgba(0,0,0,0.4);
+    transition: all 0.2s ease;
+}
+
+/* Эффект при наведении */
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 9px #2c7a5b, 0 12px 25px rgba(0,0,0,0.5);
+    background: linear-gradient(145deg, #5ce3c0, #3bb68c);
+}
+
+/* Эффект при нажатии */
+button:active {
+    transform: translateY(2px);
+    box-shadow: 0 3px #2c7a5b, 0 6px 12px rgba(0,0,0,0.3);
+    background: linear-gradient(145deg, #35a57c, #4de2b0); /* Меняем градиент при клике */
+}
+
+.header-block {
+    background-image: url('img1.jpg');
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 400px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Затемнение картинки, чтобы текст был читаемым */
+.header-block::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.2); /* лёгкая тень */
+    top: 0;
+    left: 0;
+    pointer-events: none; /* чтобы кнопки кликабельны были */
+}
+
+/* Текст поверх картинки */
+.header-block h1, 
+.header-block p {
+    position: relative;
+    color: #fff; /* Яркий текст */
+    z-index: 1;
+}
+
+.header-block.content {
+    position: relative;
+    z-index: 1; /* выше overlay */
+    color: #fff; /* яркий текст */
+    text-align: center;
+}
+
+.header-block.content button {
+    cursor: pointer;
+}
+
+
+
+.header-block.hero-content button {
+    color: #fff; /* белый текст */
+    background: linear-gradient(145deg, #4de2b0, #35a57c); /* яркий градиент */
+    border: none;
+    border-radius: 12px;
+    padding: 15px 40px;
+    font-size: 30px;
+    cursor: pointer;
+    box-shadow: 0 6px #2c7a5b, 0 10px 20px rgba(0,0,0,0.4);
+    transition: all 0.2s ease;
+}
+
+.header-block.hero-content button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 9px #2c7a5b, 0 12px 25px rgba(0,0,0,0.5);
+    background: linear-gradient(145deg, #5ce3c0, #3bb68c);
+}
+
+.header-block.hero-content button:active {
+    transform: translateY(2px);
+    box-shadow: 0 3px #2c7a5b, 0 6px 12px rgba(0,0,0,0.3);
+    background: linear-gradient(145deg, #35a57c, #4de2b0);
+}
+
+/* Убираем стандартное выделение ссылок внутри кнопок */
+.header-block.hero-content a {
+    text-decoration: none;
+}
